@@ -102,7 +102,7 @@
     "rollup-plugin-dts": "6.2.3",
     "rollup-plugin-jscc": "2.0.0",
     "rollup-plugin-visualizer": "6.0.4",
-    "serve": "14.2.5",
+    "serve": "14.2.6",
     "sinon": "19.0.5",
     "typedoc": "0.28.13",
     "typedoc-plugin-mdn-links": "5.0.9",
